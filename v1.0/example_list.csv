@@ -1,0 +1,113 @@
+Statement;Header;Field Name;Field Value;;;;;;;;;
+Statement;Data;Title;X;;;;;;;;;
+Statement;Data;Period;X;;;;;;;;;
+Statement;Data;WhenGenerated;X;;;;;;;;;
+Summary;Header;Field Name;X;;;;;;;;;
+Summary;Data;Base Currency;X;;;;;;;;;
+Summary;Data;Starting Cash;X;;;;;;;;;
+Summary;Data;Change;X;;;;;;;;;
+Summary;Data;Ending Cash;X;;;;;;;;;
+Transaction History;Header;Date;Account;Description;Transaction Type;Symbol;Quantity;Price;Price Currency;Gross Amount ;Commission;Net Amount
+Transaction History;Data;2026-12-14;X;NVIDIA CORP;Buy;NVD;40.0;119.16;EUR;-4766.4;-3.0;-4769.4
+Transaction History;Data;2026-11-23;X;NVIDIA CORP;Buy;NVD;10.0;148.14;EUR;-1481.4;-3.0;-1484.4
+Transaction History;Data;2026-11-18;X;ROBINHOOD MARKETS INC - A;Buy;7KY;100.0;64.5;EUR;-6450.0;-3.0;-6453.0
+Transaction History;Data;2026-11-05;X;AMAZON.COM INC;Sell;AMZ;-50.0;239.0;EUR;11950.0;-3.0;11947.0
+Transaction History;Data;2026-11-05;X;AMAZON.COM INC;Sell;AMZ;-50.0;239.0;EUR;11950.0;-;11950.0
+Transaction History;Data;2026-11-05;X;ALPHABET INC-CL A;Buy;ABEA;60.0;259.5;EUR;-15570.0;-3.0;-15573.0
+Transaction History;Data;2026-10-29;X;ALPHABET INC-CL A;Buy;ABEA;30.0;260.0;EUR;-7800.0;-3.0;-7803.0
+Transaction History;Data;2026-10-27;X;ALPHABET INC-CL A;Buy;ABEA;60.0;285.95;EUR;-17157.0;-3.0;-17160.0
+Transaction History;Data;2026-10-16;X;META PLATFORMS INC-CLASS A;Buy;FB2A;50.0;658.0;EUR;-32900.0;-3.0;-32903.0
+Transaction History;Data;2026-10-16;X;AMAZON.COM INC;Buy;AMZ;100.0;226.0;EUR;-22600.0;-3.0;-22603.0
+Transaction History;Data;2026-10-15;X;ALPHABET INC-CL A;Sell;ABEA;-200.0;304.55;EUR;60910.0;-3.0455;60906.9545
+Transaction History;Data;2026-10-15;X;AMAZON.COM INC;Sell;AMZ;-100.0;222.0;EUR;22200.0;-3.0;22197.0
+Transaction History;Data;2026-10-15;X;ALPHABET INC-CL A;Buy;ABEA;50.0;311.85;EUR;-15592.5;-3.0;-15595.5
+Transaction History;Data;2026-10-15;X;ALPHABET INC-CL A;Buy;ABEA;50.0;311.9;EUR;-15595.0;-;-15595.0
+Transaction History;Data;2026-10-15;X;ALPHABET INC-CL A;Sell;ABEA;-100.0;313.0;EUR;31300.0;-3.0;31297.0
+Transaction History;Data;2026-10-15;X;ADVANCED MICRO DEVICES;Buy;AMD;50.0;489.0;EUR;-24450.0;-3.0;-24453.0
+Transaction History;Data;2026-10-02;X;ADVANCED MICRO DEVICES;Buy;AMD;50.0;553.0;EUR;-27650.0;-3.0;-27653.0
+Transaction History;Data;2026-10-01;X;ADVANCED MICRO DEVICES;Sell;AMD;-40.0;539.0;EUR;21560.0;-3.0;21557.0
+Transaction History;Data;2026-10-01;X;NETFLIX INC;Sell;NFC;-100.0;60.42;EUR;6042.0;-3.0;6039.0
+Transaction History;Data;2026-09-29;X;ADVANCED MICRO DEVICES;Buy;AMD;40.0;538.0;EUR;-21520.0;-3.0;-21523.0
+Transaction History;Data;2026-09-29;X;NETFLIX INC;Buy;NFC;100.0;61.87;EUR;-6187.0;-3.0;-6190.0
+Transaction History;Data;2026-09-25;X;AMAZON.COM INC;Buy;AMZ;100.0;217.35;EUR;-21735.0;-3.0;-21738.0
+Transaction History;Data;2026-09-23;X;ALPHABET INC-CL A;Buy;ABEA;50.0;300.0;EUR;-15000.0;-3.0;-15003.0
+Transaction History;Data;2026-09-23;X;AMAZON.COM INC;Sell;AMZ;-100.0;219.05;EUR;21905.0;-3.0;21902.0
+Transaction History;Data;2026-09-23;X;NVIDIA CORP;Sell;NVD;-100.0;197.72;EUR;19772.0;-3.0;19769.0
+Transaction History;Data;2026-09-22;X;APPLE INC;Sell;APC;-100.0;300.0;USD;30000.0;-3.0;29997.0
+Transaction History;Data;2026-09-17;X;AMAZON.COM INC;Buy;AMZ;80.0;216.95;EUR;-17356.0;-3.0;-17359.0
+Transaction History;Data;2026-09-17;X;AMAZON.COM INC;Buy;AMZ;20.0;216.95;EUR;-4339.0;-;-4339.0
+Transaction History;Data;2026-09-11;X;NVIDIA CORP;Buy;NVD;100.0;189.92;EUR;-18992.0;-3.0;-18995.0
+Transaction History;Data;2026-09-10;X;ALPHABET INC-CL A;Buy;ABEA;50.0;284.45;EUR;-14222.5;-3.0;-14225.5
+Transaction History;Data;2026-09-09;X;NVIDIA CORP;Sell;NVD;-100.0;193.0;EUR;19300.0;-3.0;19297.0
+Transaction History;Data;2026-08-25;X;NVIDIA CORP;Buy;NVD;50.0;180.98;EUR;-9049.0;-3.0;-9052.0
+Transaction History;Data;2026-08-25;X;NVIDIA CORP;Buy;NVD;30.0;180.98;EUR;-5429.4;-;-5429.4
+Transaction History;Data;2026-08-25;X;NVIDIA CORP;Buy;NVD;20.0;180.98;EUR;-3619.6;-;-3619.6
+Transaction History;Data;2026-08-14;X;APPLE INC;Buy;APC;40.0;264.0;USD;-10560.0;-3.0;-10563.0
+Transaction History;Data;2026-08-11;X;ALPHABET INC-CL A;Buy;ABEA;100.0;309.7;EUR;-30970.0;-3.0;-30973.0
+Transaction History;Data;2026-08-05;X;NVIDIA CORP;Sell;NVD;-200.0;186.44;EUR;37288.0;-3.0;37285.0
+Transaction History;Data;2026-08-04;X;NVIDIA CORP;Buy;NVD;90.0;181.0;EUR;-16290.0;-3.0;-16293.0
+Transaction History;Data;2026-08-03;X;APPLE INC;Buy;APC;60.0;267.35;USD;-16041.0;-3.0;-16044.0
+Transaction History;Data;2026-08-03;X;ALPHABET INC-CL A;Sell;ABEA;-120.0;320.0;EUR;38400.0;-3.0;38397.0
+Transaction History;Data;2026-07-27;X;NVIDIA CORP;Buy;NVD;110.0;176.24;EUR;-19386.4;-3.0;-19389.4
+Transaction History;Data;2026-07-24;X;ALPHABET INC-CL A;Buy;ABEA;40.0;281.4;EUR;-11256.0;-3.0;-11259.0
+Transaction History;Data;2026-07-23;X;NVIDIA CORP;Sell;NVD;-230.0;182.0;EUR;41860.0;-3.0;41857.0
+Transaction History;Data;2026-07-09;X;ALPHABET INC-CL A;Buy;ABEA;50.0;316.0;EUR;-15800.0;-3.0;-15803.0
+Transaction History;Data;2026-07-09;X;ALPHABET INC-CL A;Buy;ABEA;30.0;316.0;EUR;-9480.0;-;-9480.0
+Transaction History;Data;2026-07-03;X;APPLE INC;Sell;APC;-10.0;267.0;USD;2670.0;-3.0;2667.0
+Transaction History;Data;2026-07-03;X;APPLE INC;Sell;APC;-90.0;267.0;USD;24030.0;-;24030.0
+Transaction History;Data;2026-06-30;X;NVIDIA CORP;Buy;NVD;50.0;172.0;EUR;-8600.0;-3.0;-8603.0
+Transaction History;Data;2026-06-17;X;APPLE INC;Buy;APC;80.0;258.0;USD;-20640.0;-3.0;-20643.0
+Transaction History;Data;2026-06-17;X;APPLE INC;Buy;APC;20.0;258.0;USD;-5160.0;-;-5160.0
+Transaction History;Data;2026-06-05;X;NVIDIA CORP;Buy;NVD;80.0;182.98;EUR;-14638.4;-3.0;-14641.4
+Transaction History;Data;2026-06-05;X;AIRBUS SE;Sell;AIR;-100.0;179.0;EUR;17900.0;-3.0;17897.0
+Transaction History;Data;2026-06-04;X;AIRBUS SE;Buy;AIR;100.0;169.68;EUR;-16968.0;-3.0;-16971.0
+Transaction History;Data;2026-06-04;X;NVIDIA CORP;Buy;NVD;100.0;183.0;EUR;-18300.0;-3.0;-18303.0
+Transaction History;Data;2026-05-29;X;PALANTIR TECHNOLOGIES INC-A;Sell;PTX;-90.0;127.0;EUR;11430.0;-3.0;11427.0
+Transaction History;Data;2026-05-29;X;AIRBUS SE;Sell;AIR;-160.0;179.56;EUR;28729.6;-3.0;28726.6
+Transaction History;Data;2026-05-21;X;AIRBUS SE;Buy;AIR;60.0;165.96;EUR;-9957.6;-3.0;-9960.6
+Transaction History;Data;2026-05-13;X;AIRBUS SE;Buy;AIR;100.0;172.0;EUR;-17200.0;-3.0;-17203.0
+Transaction History;Data;2026-05-07;X;BOEING CO/THE;Sell;BCO;-50.0;200.0;EUR;10000.0;-3.0;9997.0
+Transaction History;Data;2026-05-07;X;NVIDIA CORP;Buy;NVD;150.0;178.74;EUR;-26811.0;-3.0;-26814.0
+Transaction History;Data;2026-05-07;X;NVIDIA CORP;Sell;NVD;-150.0;181.4;EUR;27210.0;-3.0;27207.0
+Transaction History;Data;2026-05-07;X;NVIDIA CORP;Sell;NVD;-20.0;175.98;EUR;3519.6;-3.0;3516.6
+Transaction History;Data;2026-05-07;X;NVIDIA CORP;Sell;NVD;-110.0;175.98;EUR;19357.8;-;19357.8
+Transaction History;Data;2026-05-06;X;NVIDIA CORP;Buy;NVD;80.0;169.64;EUR;-13571.2;-3.0;-13574.2
+Transaction History;Data;2026-05-05;X;APPLE INC;Sell;APC;-60.0;236.0;USD;14160.0;-;14160.0
+Transaction History;Data;2026-05-05;X;APPLE INC;Sell;APC;-20.0;236.0;USD;4720.0;-3.0;4717.0
+Transaction History;Data;2026-05-04;X;PALANTIR TECHNOLOGIES INC-A;Buy;PTX;90.0;126.44;EUR;-11379.6;-3.0;-11382.6
+Transaction History;Data;2026-05-04;X;AIRBUS SE;Sell;AIR;-60.0;178.0;EUR;10680.0;-3.0;10677.0
+Transaction History;Data;2026-04-30;X;NVIDIA CORP;Sell;NVD;-50.0;178.0;EUR;8900.0;-3.0;8897.0
+Transaction History;Data;2026-04-30;X;NVIDIA CORP;Buy;NVD;50.0;170.0;EUR;-8500.0;-3.0;-8503.0
+Transaction History;Data;2026-04-30;X;NVIDIA CORP;Buy;NVD;50.0;178.96;EUR;-8948.0;-3.0;-8951.0
+Transaction History;Data;2026-04-27;X;APPLE INC;Buy;APC;80.0;229.0;USD;-18320.0;-3.0;-18323.0
+Transaction History;Data;2026-04-24;X;BOEING CO/THE;Buy;BCO;50.0;200.0;EUR;-10000.0;-3.0;-10003.0
+Transaction History;Data;2026-04-20;X;AIRBUS SE;Buy;AIR;60.0;175.94;EUR;-10556.4;-3.0;-10559.4
+Transaction History;Data;2026-04-17;X;AIRBUS SE;Sell;AIR;-50.0;175.0;EUR;8750.0;-3.0;8747.0
+Transaction History;Data;2026-04-16;X;APPLE INC;Sell;APC;-130.0;228.0;USD;29640.0;-3.0;29637.0
+Transaction History;Data;2026-04-15;X;APPLE INC;Buy;APC;40.0;221.3;USD;-8852.0;-3.0;-8855.0
+Transaction History;Data;2026-04-15;X;NVIDIA CORP;Sell;NVD;-60.0;166.0;EUR;9960.0;-3.0;9957.0
+Transaction History;Data;2026-04-15;X;NVIDIA CORP;Sell;NVD;-1.0;166.0;EUR;166.0;-;166.0
+Transaction History;Data;2026-04-13;X;AIRBUS SE;Buy;AIR;50.0;169.42;EUR;-8471.0;-3.0;-8474.0
+Transaction History;Data;2026-03-16;X;APPLE INC;Buy;APC;5.091;218.7;USD;-1113.4017;-;-1113.4017
+Transaction History;Data;2026-03-16;X;APPLE INC;Buy;APC;40.0;218.7;USD;-8748.0;-3.0;-8751.0
+Transaction History;Data;2026-03-16;X;ALPHABET INC-CL A;Sell;ABEA;-30.0;264.0;EUR;7920.0;-3.0;7917.0
+Transaction History;Data;2026-03-16;X;ALPHABET INC-CL A;Sell;ABEA;-8.605;264.0;EUR;2271.72;-;2271.72
+Transaction History;Data;2026-03-02;X;APPLE INC;Buy;APC;4.909;222.0;USD;-1089.798;-;-1089.798
+Transaction History;Data;2026-03-02;X;APPLE INC;Buy;APC;40.0;222.0;USD;-8880.0;-3.0;-8883.0
+Transaction History;Data;2026-02-25;X;ALPHABET INC-CL A;Buy;ABEA;5;265.25;EUR;-1.32625;-;-1.32625
+Transaction History;Data;2026-02-25;X;ALPHABET INC-CL A;Buy;ABEA;20.0;265.25;EUR;-5305.0;-;-5305.0
+Transaction History;Data;2026-02-25;X;ALPHABET INC-CL A;Buy;ABEA;8.6;265.25;EUR;-2281.15;-;-2281.15
+Transaction History;Data;2026-02-25;X;ALPHABET INC-CL A;Buy;ABEA;10.0;265.25;EUR;-2652.5;-3.0;-2655.5
+Transaction History;Data;2026-02-24;X;APPLE INC;Sell;APC;-40.0;229.0;USD;9160.0;-3.0;9157.0
+Transaction History;Data;2026-02-24;X;APPLE INC;Sell;APC;-4.955;229.0;USD;1134.695;-;1134.695
+Transaction History;Data;2026-02-18;X;APPLE INC;Buy;APC;20.0;224.0;USD;-4480.0;-;-4480.0
+Transaction History;Data;2026-02-18;X;APPLE INC;Buy;APC;4.955;224.0;USD;-1109.92;-;-1109.92
+Transaction History;Data;2026-02-18;X;APPLE INC;Buy;APC;20.0;224.0;USD;-4480.0;-3.0;-4483.0
+Transaction History;Data;2026-02-11;X;NVIDIA CORP;Buy;NVD;1.0;161.54;EUR;-161.54;-;-161.54
+Transaction History;Data;2026-02-11;X;NVIDIA CORP;Buy;NVD;60.0;161.54;EUR;-9692.4;-3.0;-9695.4
+Transaction History;Data;2026-02-09;X;APPLE INC;Sell;APC;-6.118;229.75;USD;1405.6105;-;1405.6105
+Transaction History;Data;2026-02-09;X;APPLE INC;Sell;APC;-20.0;229.75;USD;4595.0;-3.0;4592.0
+Transaction History;Data;2026-02-04;X;APPLE INC;Buy;APC;3.876;229.1;USD;-887.9916;-;-887.9916
+Transaction History;Data;2026-02-04;X;APPLE INC;Buy;APC;10.0;229.1;USD;-2291.0;-;-2291.0
+Transaction History;Data;2026-02-04;X;APPLE INC;Buy;APC;10.0;229.1;USD;-2291.0;-3.0;-2294.0
+Transaction History;Data;2026-01-26;X;APPLE INC;Buy;APC;2.242;209.55;USD;-469.8111;-1.25;-471.0611
